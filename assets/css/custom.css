@@ -1,0 +1,64 @@
+/* Bluish turquoise and white design */
+:root {
+  --tq-deep: #0c4a5e;
+  --tq-blue: #0369a1;
+  --tq-main: #0891b2;
+  --tq-light: #22d3ee;
+  --tq-mist: #ecfeff;
+  --tq-line: rgba(8, 145, 178, 0.22);
+}
+
+html { scroll-behavior: smooth; }
+
+/* Navigation bar with a gradient accent line */
+#site-header { position: sticky; }
+#site-header::after {
+  content: "";
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--tq-blue), var(--tq-light));
+}
+
+/* Alternate white and soft turquoise bands */
+.hbb-section:nth-of-type(even) {
+  background-image: linear-gradient(180deg, rgba(34,211,238,0.11), rgba(3,105,161,0.05));
+}
+
+/* Section titles with a short gradient underline */
+.hbb-section .home-section-bg + div > .text-3xl:first-child { color: var(--tq-deep); }
+.hbb-section .home-section-bg + div > .text-3xl:first-child::after {
+  content: "";
+  display: block;
+  width: 4rem;
+  height: 4px;
+  margin: 0.7rem auto 0;
+  border-radius: 4px;
+  background: linear-gradient(90deg, var(--tq-blue), var(--tq-light));
+}
+.dark .hbb-section .home-section-bg + div > .text-3xl:first-child { color: #a5f3fc; }
+
+/* Profile photo ring */
+img.avatar {
+  box-shadow: 0 0 0 5px #fff, 0 0 0 9px var(--tq-light), 0 18px 40px rgba(3,105,161,0.28);
+}
+
+/* Cards: soft border and lift on hover */
+.hbb-section .group.rounded-xl,
+.hbb-section .group.rounded-2xl,
+.hbb-section article {
+  border: 1px solid var(--tq-line);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.hbb-section article:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 30px rgba(3, 105, 161, 0.18);
+}
+
+::selection { background: var(--tq-light); color: #062a36; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .hbb-section article { transition: none; }
+  .hbb-section article:hover { transform: none; }
+}

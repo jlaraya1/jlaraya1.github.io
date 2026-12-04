@@ -1,0 +1,37 @@
+# Bluish turquoise and white theme
+hugoblox:
+  meta:
+    format: "hugoblox-theme@1"
+    name: "Turquoise"
+    vendor: "custom"
+    version: "1.0.0"
+    license: "MIT"
+  type: "dual"
+  light:
+    colors:
+      primary: "cyan"
+      secondary: "sky"
+      neutral: "slate"
+    surfaces:
+      background: "#ffffff"
+      foreground: "#0f2a3a"
+      header:
+        background: "#ecfeff"
+        foreground: "#0c4a5e"
+      footer:
+        background: "#0c4a5e"
+        foreground: "#ecfeff"
+  dark:
+    colors:
+      primary: "cyan"
+      secondary: "sky"
+      neutral: "slate"
+    surfaces:
+      background: "#061a24"
+      foreground: "#e6f7fb"
+      header:
+        background: "#082634"
+        foreground: "#e6f7fb"
+      footer:
+        background: "#041219"
+        foreground: "#cfeff5"

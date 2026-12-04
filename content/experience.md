@@ -18,16 +18,23 @@ sections:
       date_format: 'January 2006'
       # Education or Experience section first?
       is_education_first: false
-  - block: resume-skills
+  - block: markdown
     content:
-      title: Skills & Hobbies
-      username: me
-  - block: resume-awards
+      title: 'Technical Skills'
+      text: |-
+        | Area | Tools and methods |
+        | :--- | :--- |
+        | Machine learning | Regression, classification, deep learning, ensemble methods, feature engineering, time series analysis |
+        | Programming | Python (pandas, NumPy, SciPy, scikit-learn, TensorFlow, Matplotlib, Django), R, SQL, Bash, Octave, Scilab, GnuPlot, ImageMagick, Hadoop, Spark |
+        | Atmospheric and HPC | CDO, NCO, NCL, Ferret, WRF, CyTera, Git, Anaconda, Jupyter |
+        | Data and instrumentation | PostgreSQL, Oracle, Grafana, Campbell Scientific AWS (Edlog, CR-Basic, LoggerNet), GIS |
+    design:
+      columns: '1'
+  - block: markdown
     content:
-      title: Awards
-      username: me
-  - block: resume-languages
-    content:
-      title: Languages
-      username: me
+      title: 'Languages'
+      text: |-
+        Spanish (native) · English (advanced, IELTS Academic 7.0) · Russian (intermediate) · German (basic)
+    design:
+      columns: '1'
 ---

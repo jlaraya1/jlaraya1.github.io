@@ -1,22 +1,31 @@
 ---
 title: 'Projects'
-date: 2024-05-19
 type: landing
 
-# Page sections
 sections:
-  - block: collection
+  - block: markdown
     content:
-      title: Selected Projects
-      text: I enjoy making things. Here are a selection of projects that I have worked on over the years.
-      filters:
-        folders:
-          - projects
+      title: 'Research Projects'
+      text: |-
+        **🌐 Open Data Website for the Cyprus Department of Meteorology** (ongoing)
+
+        Co-developer of a public open data portal, including the Python back-end for automated quality control and database ingestion.
+
+        **🌡️ Statistical Downscaling and Climate Health Impact Assessments** · finished
+
+        Bias-adjusted, statistically downscaled CMIP6 datasets supporting joint publications.
+
+        **🦟 Habitat Suitability Mapping (VECTOR)** · finished
+
+        Geophysical habitat suitability maps for *Aedes albopictus*.
+
+        **🌊 Data Restoration in Metoceanic Fields** · finished (Gazprom and ITMO University)
+
+        Machine learning ensemble methods for quality control and restoration.
+
+        **🌦️ Meteorological Quality Control Systems** · finished (IMN Costa Rica)
+
+        Operational quality-control tools and automatic weather observation workflows.
     design:
-      view: article-grid
-      fill_image: false
-      columns: 3
-      show_date: false
-      show_read_time: false
-      show_read_more: false
+      columns: '1'
 ---
