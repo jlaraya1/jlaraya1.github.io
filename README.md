@@ -1,248 +1,101 @@
-# [The Academic CV That Gets You Hired](https://github.com/HugoBlox/hugo-theme-academic-cv)
+# Jose Araya
 
-[![Screenshot](.github/preview.webp)](https://hugoblox.com/templates/academic-cv?utm_source=github&utm_medium=readme&utm_content=preview)
+**Computational Scientist / Computational Support Specialist**<br/>
+Environmental Predictions Department, CARE-C (EMME-CARE), [The Cyprus Institute](https://www.cyi.ac.cy), Nicosia, Cyprus
 
-<!-- TODO: Replace with a short demo video showing Hugo Chat generating an academic profile page -->
-<!-- https://github.com/user-attachments/assets/REPLACE_ME -->
-
-<h1 align="center">The Portfolio That Works While You Sleep</h1>
-
-<p align="center">
-  <strong>Your unfair advantage in academia.</strong><br/>
-  Stop sending PDFs into the void. Build a living portfolio that boosts citations, attracts collaborators, and lands offers — all from simple Markdown files you own.<br/>
-  Built on <a href="https://github.com/HugoBlox/kit">HugoBlox</a> — the open-source framework where AI generates your pages and you own everything as Markdown.
-</p>
-
-<p align="center">
-  <a href="https://hugoblox.com/templates/academic-cv?utm_source=github&utm_medium=readme&utm_content=cta_top"><b>Deploy Free (60s)</b></a>
-  &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://hugo.chat/?utm_source=github&utm_medium=readme&utm_content=cta_top_academic-cv"><b>Customize with AI</b></a>
-  &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://hugoblox.com/templates/academic-cv?utm_source=github&utm_medium=readme&utm_content=demo">Live Demo</a>
-</p>
-
-<div align="center">
-
-  <a href="https://github.com/HugoBlox/hugo-theme-academic-cv">
-    <img src="https://img.shields.io/github/stars/HugoBlox/hugo-theme-academic-cv?label=Star&logo=github&style=flat-square&color=181717" alt="GitHub Stars">
-  </a>
-  <a href="https://discord.gg/z8wNYzb">
-    <img src="https://img.shields.io/discord/722225264733716590?label=Discord&logo=discord&logoColor=white&style=flat-square&color=5865F2" alt="Discord">
-  </a>
-  <a href="https://github.com/HugoBlox/kit">
-    <img src="https://img.shields.io/github/stars/HugoBlox/kit?label=HugoBlox&logo=github&style=flat-square&color=181717" alt="HugoBlox Stars">
-  </a>
-
-</div>
-
-<p align="center">
-  <sub>Part of the <a href="https://github.com/HugoBlox/kit"><strong>HugoBlox</strong></a> ecosystem · Trusted by <strong>150,000+</strong> researchers at <strong>MIT, Stanford, Google & NVIDIA</strong> · Rated <strong>4.9/5</strong> (official survey) · Since <strong>2016</strong></sub>
-</p>
+[Email](mailto:j.araya@cyi.ac.cy) · [ORCID](https://orcid.org/0000-0001-6394-4402)
+<!-- Add your profile URLs: · [Google Scholar](URL) · [ResearchGate](URL) -->
 
 ---
 
-## Why This Template?
+## About
 
-Most academic CVs are static PDFs that get lost in the pile. This is an **always-on portfolio** that works 24/7 to advance your career:
+I work with machine learning, statistical downscaling and High-Performance Computing (HPC) on meteorological and climate data. My work covers data quality control and restoration, climate change impact assessment, and the databases, dashboards and open data platforms that support them.
 
-- **Students & grads** applying to top labs and industry roles — stand out with a living portfolio, not a flat PDF
-- **Researchers** who want a citable online presence with publications, projects, and talks in one place
-- **Faculty & PIs** showcasing their lab, group news, and team members
-- **Anyone with publications** who wants auto-imported citations from BibTeX/DOI without manual formatting
+**Core expertise:** data analysis and visualization · statistical downscaling and bias adjustment · predictive analytics and forecasting · metocean data quality control and gap-filling · big data and HPC workflows
 
-> *"My citations went up 3x after switching to this template. Colleagues started finding my work through Google Scholar links back to my site. The BibTeX auto-sync is a lifesaver."*
-> — **Dr. Li Zhang**, AI Research Scientist
+## Education
 
-> *"I set this up during a weekend and my PhD students had their profiles live by Monday. They just edit Markdown — no tickets to IT, no WordPress logins."*
-> — **Prof. Sarah Chen**, Computer Science, ETH Zürich
+| Period | Degree | Institution |
+| :--- | :--- | :--- |
+| 2015 – 2018 | PhD in Engineering (Informatics and Computer Engineering) | ITMO University, Russia |
+| 2004 – 2007 | Licentiate Degree in Meteorology | University of Costa Rica |
+| 1997 – 2003 | Bachelor's Degree in Meteorology (awarded 2004) | University of Costa Rica |
 
-<p align="center">
-  <a href="https://hugoblox.com/templates/academic-cv?utm_source=github&utm_medium=readme&utm_content=cta_mid">
-    <img src="https://img.shields.io/badge/⚡️%20Deploy%20Your%20CV%20in%2060s-7c3aed?style=for-the-badge" alt="Deploy this template" width="400">
-  </a>
-</p>
+## Experience
 
----
+| Period | Role | Organization |
+| :--- | :--- | :--- |
+| 2020 – present | Computational Scientist / Computational Support Specialist | The Cyprus Institute |
+| 2004 – 2015 | Senior Meteorologist and Data Analyst | National Meteorological Institute (IMN), Costa Rica |
+| 2004 – 2011 | Part-time Lecturer, Physics and Meteorology | University of Costa Rica |
+| 2001 – 2003 | High School Mathematics Teacher | Open Education Institute (IDEA), Costa Rica |
 
-## Features
+## Technical Skills
 
-| Feature | Benefit |
+| Area | Tools and methods |
 | :--- | :--- |
-| **BibTeX / DOI auto-import** | Drop in a `.bib` file — publication pages generated automatically with proper citations. |
-| **Jupyter & RMarkdown** | Publish `.ipynb` notebooks as beautiful posts — code, outputs, and narrative intact. |
-| **LaTeX math** | Native rendering for equations and technical writing. |
-| **Markdown slides** | Present with reveal.js — math, syntax highlighting, diagrams, speaker notes. |
-| **SEO & AI-ready** | Optimized for search engines and LLMs — your work gets found, cited, and recommended. |
-| **AI page generation** | Describe what you need to [Hugo Chat](https://hugo.chat/?utm_source=github&utm_medium=readme&utm_content=features_academic-cv) — get structured pages with correct front matter instantly. |
-| **Visual editor** | Drag-and-drop blocks in VS Code with [Ownable CMS](https://marketplace.visualstudio.com/items?itemName=ownable.ownable). No coding needed. |
-| **Plain Markdown** | Every file is human-readable. No database, no lock-in, take your content anywhere. |
-| **Free hosting** | Deploy to GitHub Pages, Netlify, Vercel, or Cloudflare — all free tier. |
+| Machine learning | Regression, classification, deep learning, ensemble methods, feature engineering, time series analysis |
+| Programming | Python (pandas, NumPy, SciPy, scikit-learn, TensorFlow, Matplotlib, Django), R, SQL, Bash, Octave, Scilab, GnuPlot, ImageMagick, Hadoop, Spark |
+| Atmospheric and HPC | CDO, NCO, NCL, Ferret, WRF, CyTera, Git, Anaconda, Jupyter |
+| Data and instrumentation | PostgreSQL, Oracle, Grafana, Campbell Scientific AWS (Edlog, CR-Basic, LoggerNet), GIS |
 
----
+**Languages:** Spanish (native) · English (advanced, IELTS Academic 7.0) · Russian (intermediate) · German (basic)
 
-## 🚀 Get Started
+## Research Projects
 
-### Step 1: Deploy Your Site
+- **Open Data Website for the Cyprus Department of Meteorology** (ongoing): co-developer of a public open data portal, including the Python back-end for automated quality control and database ingestion.
+- **Statistical Downscaling and Climate Health Impact Assessments:** bias-adjusted, statistically downscaled CMIP6 datasets supporting joint publications.
+- **Habitat Suitability Mapping (VECTOR):** geophysical habitat suitability maps for *Aedes albopictus*.
+- **Data Restoration in Metoceanic Fields** (Gazprom and ITMO University): machine learning ensemble methods for quality control and restoration.
+- **Meteorological Quality Control Systems** (IMN Costa Rica): operational quality-control tools and automatic weather observation workflows.
 
-**Option A: Launch in browser** (fastest — no install needed)
+## Selected Publications
 
-> [!TIP]
-> Deploy a live site in 60 seconds — no software to install:
-> [**Deploy Academic CV free**](https://hugoblox.com/templates/academic-cv?utm_source=github&utm_medium=readme&utm_content=get_started)
-
-**Option B: Use the CLI**
-
-```bash
-# Requires Hugo Extended & Node.js
-npx hugoblox create site --template academic-cv
-```
-
-### Step 2: Customize With AI + Visual Editing
-
-<table>
-<tr>
-<td width="50%">
-
-**✨ Hugo Chat** — AI customization
-
-Tell Hugo Chat what you want in plain English. It generates structured pages with the right front matter, shortcodes, and blocks for this template.
-
-> *"Add a publications page with my 2024 papers from this BibTeX file"*
-
-[**Try Hugo Chat — free**](https://hugo.chat/?utm_source=github&utm_medium=readme&utm_content=step2_academic-cv)
-
-</td>
-<td width="50%">
-
-**Ownable CMS** — visual editing in VS Code
-
-1. Install [Ownable CMS](https://marketplace.visualstudio.com/items?itemName=ownable.ownable)
-2. Open your project in VS Code
-3. Click the Ownable icon to start editing visually
-
-</td>
-</tr>
-</table>
-
-![Ownable CMS in Action](https://raw.githubusercontent.com/HugoBlox/kit/main/.github/media/studio/slide-1.webp)
-*Ownable CMS: Drag-and-drop page builder inside VS Code.*
-
-> [!NOTE]
-> **New to Hugo?** No problem. You don't need to know Hugo — edit visually or write Markdown. Hugo is the engine under the hood that makes your site fast, secure, and free to host. [Learn more →](https://docs.ownable.dev/?utm_source=github&utm_medium=readme&utm_content=docs_academic-cv)
-
----
-
-## 💎 Go Premium
-
-Love the free version? **Academic CV Pro** and **Resume Pro** take it further:
-
-- Premium designs that make an unforgettable first impression
-- Advanced timeline and layout options
-- Full-featured course/lecture sections
-- Remove attribution, priority support
-
-| | **Academic CV** (Free) | **Academic CV Pro** |
-| :--- | :---: | :---: |
-| Design | Professional & clean | **Premium designs** |
-| Layouts | Standard sections | **Advanced timelines** |
-| Courses/lectures | Basic | **Full-featured** |
-| Support | Community | **Priority** |
-
-<p align="center">
-  <a href="https://hugoblox.com/pricing?utm_source=github&utm_medium=readme&utm_content=premium_academic-cv"><b>Compare plans</b></a>
-  &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://hugoblox.com/templates/academic-cv-pro?utm_source=github&utm_medium=readme&utm_content=premium_deploy_academic-cv"><b>Deploy Academic CV Pro</b></a>
-  &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://hugoblox.com/templates/resume-pro?utm_source=github&utm_medium=readme&utm_content=premium_deploy_resume"><b>Deploy Resume Pro</b></a>
-</p>
-
----
-
-## 🏆 Why HugoBlox?
-
-> *Why not just use WordPress, Webflow, or an AI builder like Lovable?*
-
-| | **AI builders** (Lovable, v0) | **CMS platforms** (WordPress, Webflow) | **HugoBlox** |
-| :--- | :---: | :---: | :---: |
-| AI generates your pages | Yes | No | **Yes** |
-| You own the output as readable files | No — React code | No — database | **Yes — Markdown** |
-| Free to host forever | No | No | **Yes** |
-| Human-editable without the tool | Barely | No | **Yes — it's Markdown** |
-| Open source | No | No | **Yes — MIT licensed** |
-
-> [!IMPORTANT]
-> Your content is plain Markdown files. No lock-in, no database, no vendor dependency. If you ever want to leave, take your files and go.
-
----
-
-## FAQ
+- Neira, M., Georgiades, P., Proestos, Y., Economou, T., **Araya, J.**, Malas, S., et al. (2026). Climate change and thermal stress in cattle: Global projections with high temporal resolution. *PLOS Climate*, 5(1), e0000761. [DOI](https://doi.org/10.1371/journal.pclm.0000761)
+- Georgiades, P., Economou, T., Proestos, Y., **Araya, J.**, Lelieveld, J., & Neira, M. (2025). Global projections of heat stress at high temporal resolution using machine learning. *Earth System Science Data*, 17, 1153–1171. [DOI](https://doi.org/10.5194/essd-17-1153-2025)
+- Hajat, S., Proestos, Y., **Araya-Lopez, J.-L.**, Economou, T., & Lelieveld, J. (2023). Current and future trends in heat-related mortality in the MENA region: a health impact assessment with bias-adjusted statistically downscaled CMIP6 (SSP-based) data and Bayesian inference. *The Lancet Planetary Health*, 7(4), e282–e290. [DOI](https://doi.org/10.1016/S2542-5196(23)00045-1)
 
 <details>
-<summary><b>Do I need to know Hugo?</b></summary>
-No. Edit visually with Ownable CMS or write Markdown. Hugo is the build engine — you don't need to touch it.
+<summary><b>Earlier publications (2006 – 2018)</b></summary>
+
+- **Araya-Lopez, J.L.**, Nikitin, N.O., & Kalyuzhnaya, A.V. (2018). Case-adaptive ensemble technique for met-ocean data restoration. *Procedia Computer Science*, 136, 311–320.
+- **Araya-López, J.L.**, Uteuov, A., & Kalyuzhnaya, A.V. (2017). Quality control and data restoration of metocean Arctic data. *Procedia Computer Science*, 119, 315–324.
+- **Araya-López, J.L.**, Kalyuzhnaya, A.V., Kosukhin, S.S., & Ivanov, S.V. (2016). Data Quality Control for St. Petersburg Flood Warning System. *Procedia Computer Science*, 80, 2128–2140.
+- **Araya-López, J.L.** (2015). Using a cross-validation criterion for assessing the performance of a multivariate data imputation method (Spanish). *Tópicos Meteorológicos y Oceanográficos*, 14, 27–36.
+- **Araya-López, J.L.** (2014). Experiences in the operational implementation of a multivariate method for imputation of meteorological data (Spanish). *Tecnología en Marcha*, 27(3), 70–79.
+- **Araya-López, J.L.** (2014). A computer program for processing and quality-controlling hourly meteorological data in a semi-automatic way (Spanish). *Tópicos Meteorológicos y Oceanográficos*, 13, 27–42.
+- **Araya-López, J.L.** (2011). Quality control for precipitation, irradiance, and wind data (Spanish). *Revista de Climatología*, 11, 11–29.
+- **Araya-López, J.L.** (2011). Quality control for surface air temperature and relative humidity (Spanish). *Tecnología en Marcha*, 24(1), 33–49.
+- **Araya-López, J.L.** & Alfaro, E. (2008). Quality control algorithms for detecting atypical inter-tip time sequences in tipping buckets (Spanish). *Tecnología en Marcha*, 22(2), 63–78.
+- **Araya-López, J.L.** & Alfaro, E. (2008). Test and implementation of Quality Control Algorithms for surface temperature data (Spanish). *Tecnología en Marcha*, 21(3), 47–61.
+- **Araya-López, J.L.** (2006). *Quality Control Algorithms for Data Generated by Automatic Weather Stations* (Spanish). Licentiate Thesis, University of Costa Rica.
+
 </details>
 
-<details>
-<summary><b>Can I import my existing publications?</b></summary>
-Yes. Drop a BibTeX file and publication pages are generated automatically with proper citations, metadata, and links.
-</details>
+## Software Patent
 
-<details>
-<summary><b>Can I host for free?</b></summary>
-Yes. GitHub Pages, Netlify, Vercel, and Cloudflare Pages all have free tiers for static sites.
-</details>
+**No. 2018664149** (registered October 12, 2018): *System for Adaptive Ensemble Metocean Data Restoration.* Araya-Lopez, J.L., Nikitin, N.O., Kalyuzhnaya, A.V., Kosukhin, S.S., Boukhanovsky, A.V.
 
-<details>
-<summary><b>Can I migrate my content later?</b></summary>
-Yes. Your site is just Markdown files in a folder. Copy them anywhere.
-</details>
+## Talks and Academic Service
 
-<details>
-<summary><b>What's Hugo Chat?</b></summary>
-An AI assistant trained on Hugo and HugoBlox docs. Describe what you want and it generates the right pages with correct front matter. <a href="https://hugo.chat/?utm_source=github&utm_medium=readme&utm_content=faq_academic-cv">Free to try.</a>
-</details>
+- **WMO TECO 2026**, Amsterdam: *A Framework for Quality Control and Data Restoration of Meteorological Data Over Cyprus Using Machine Learning Methods, WRF Data and High Performance Computing*
+- **EGU General Assembly 2025**: *Use of Synthetic Time Series Datasets for Quality Control of Meteorological Data*
+- **CARE-C Seminar** (May 18, 2025): *Reducing Collinearity Using PCA: A Case Study with Synthetic Datasets*
+- **EuroCC-2 HPC for Research** (2024): *Using Machine Learning Methods and Hybrid Data Sources for Quality Control and Restoration of Meteorological Data*
+- **WMO TECO 2024**, Vienna: *Use of Machine Learning Methods for Quality Control and Data Restoration of Metocean Data*
+- **Doctoral Evaluation Committee** (2024), Instituto Tecnológico de Costa Rica
+- **Climate and Atmosphere Research and Innovation Workshop** (2021), poster: *Statistical Disaggregation and Bias-Adjustment of CMIP6 Variables for Climate Change Impact Studies*
+- **Earlier conferences** (2006 – 2017): WMO TECO, ICCS, YSC and others
 
-<details>
-<summary><b>Can I cancel Pro anytime?</b></summary>
-Yes. No questions asked.
-</details>
+## Selected Training
+
+- Machine Learning for Earth Systems Modelling, Course 2, ECMWF / Destination Earth (2026)
+- ESiWACE Summer School on Effective HPC for Climate and Weather (2020)
+- CODATA-RDA Research Data Science School (2019)
+- Winter School on Spatial and Spatio-Temporal Statistics (2014)
+- Utrecht Summer School in Physics of the Climate System (2007)
 
 ---
 
-<h2 align="center">🚀 Ready to launch?</h2>
-
-<p align="center">
-  Deploy in 60 seconds. Customize with AI. Own it as Markdown forever.
-</p>
-
-<p align="center">
-  <a href="https://hugoblox.com/templates/academic-cv?utm_source=github&utm_medium=readme&utm_content=cta_final"><b>Deploy Academic CV — free</b></a>
-  &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://hugo.chat/?utm_source=github&utm_medium=readme&utm_content=cta_final_academic-cv"><b>Customize with AI</b></a>
-</p>
-
----
-
-## Community & Support
-
-- 💬 [**Discord**](https://discord.gg/z8wNYzb) — ask questions, share your site
-- 📚 [**Docs**](https://docs.ownable.dev/?utm_source=github&utm_medium=readme&utm_content=community_academic-cv)
-- ⭐ [**Star HugoBlox**](https://github.com/HugoBlox/kit) — help others find it
-- 🐦 [**Follow on X**](https://x.com/GoOwnable)
-
-### Sponsors
-
-[**❤️ Sponsor on GitHub**](https://github.com/sponsors/gcushen) | [**🏢 Become a Partner**](https://github.com/sponsors/gcushen)
-
----
-
-Copyright 2016-present [**Lore Labs**](https://lore.tech/?utm_source=github&utm_medium=readme).
-Released under the [MIT License](./LICENSE.md).
-
-<p align="center">
-  <sub>HugoBlox is a trademark of Lore Labs.</sub>
-</p>
-
-<!--START_SECTION:news-->
-<!--Updated at 2026-11-29T04:30:40.550Z-->
-<!--END_SECTION:news-->
+<sub>Site template: <a href="https://github.com/HugoBlox/hugo-theme-academic-cv">HugoBlox Academic CV</a> (MIT License).</sub>
